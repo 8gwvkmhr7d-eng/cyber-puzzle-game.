@@ -1,2 +1,2 @@
-# cyber-puzzle-game.
+# cyber-puzzle-game
 لعبة the cmatrix
